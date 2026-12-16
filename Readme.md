@@ -1,7 +1,16 @@
+[![Hardware license: TAPR OHL](https://img.shields.io/badge/hardware-TAPR--OHL--1.0-blue.svg)](LICENSE.txt)
+[![Latest release](https://img.shields.io/github/v/release/kelu124/echomods?label=release)](https://github.com/kelu124/echomods/releases/latest)
+![GitHub last commit](https://img.shields.io/github/last-commit/kelu124/echomods)
+
+[![Website: un0rick.cc](https://img.shields.io/badge/website-un0rick.cc-green.svg)](https://un0rick.cc)
+[![Email: kelu@un0rick.cc](https://img.shields.io/badge/email-kelu%40un0rick.cc-informational.svg)](mailto:kelu@un0rick.cc)
+[![un0rick.cc Matrix](https://img.shields.io/badge/un0rick.cc-Matrix-black.svg?logo=matrix)](https://matrix.to/#/!dEbJSiragnEvzVBdUa:matrix.org?via=matrix.org)
+[![OSII Matrix](https://img.shields.io/badge/OSII-Matrix-black.svg?logo=matrix)](https://matrix.to/#/#osii-ultrasound:matrix.org)
+[![Buy on Tindie](https://img.shields.io/badge/Tindie-store-17aeb9.svg)](https://www.tindie.com/stores/kelu124/)
+
 ![GitHub repo size](https://img.shields.io/github/repo-size/kelu124/echomods?style=plastic)
 ![GitHub language count](https://img.shields.io/github/languages/count/kelu124/echomods?style=plastic)
 ![GitHub top language](https://img.shields.io/github/languages/top/kelu124/echomods?style=plastic)
-![GitHub last commit](https://img.shields.io/github/last-commit/kelu124/echomods?color=red&style=plastic)
 
 [![Patreon](https://img.shields.io/badge/patreon-donate-orange.svg)](https://www.patreon.com/kelu124) 
 [![Kofi](https://badgen.net/badge/icon/kofi?icon=kofi&label)](https://ko-fi.com/G2G81MT0G)
